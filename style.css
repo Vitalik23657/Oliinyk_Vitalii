@@ -1,0 +1,94 @@
+body {
+  font-family: 'Times New Roman', serif;
+  background-color: #696666;
+  margin: 0;
+  padding: 0;
+}
+
+.fixed-block {
+  width: 240px;
+  height: 320px;
+  position: fixed;
+  top: 100px;
+  left: 150px;
+  border: 1px solid #201e1e;
+  border-radius: 5px;
+  padding: 7px;
+  text-align: center;
+  color: yellow;
+  cursor: ne-resize;
+  background-color: black;
+  animation: fadeInDown 2s;
+}
+
+.main-block {
+  width: 1200px;
+  height: 320px;
+  background-color: black;
+  color: rgb(251, 255, 29);
+  padding: 10px;
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 500px;
+  border-radius: 5px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 140px;
+  height: 140px;
+  border-radius: 10px;
+  animation: bounceIn 2s;
+}
+
+.links {
+  height: 55px;
+  background-color: #080808;
+  text-align: center;
+  margin: 40px;
+  border: 2px solid #363333;
+  border-radius: 5px;
+}
+
+.links a {
+  color: #c2e400;
+  text-decoration: none;
+}
+
+.animate__animated.animate__fadeIn {
+  --animate-duration: 2s;
+}
+
+.prices {
+  width: 400px;
+  height: auto;
+  text-align: center;
+  border: 2px solid #363333;
+  border-radius: 5px;
+  background-color: #080808;
+  color: #c2e400;
+  margin: 0 auto;
+}
+
+.products {
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.old-price {
+  color: rgb(194, 11, 11);
+  text-decoration: line-through; 
+}
+
+.new-price {
+  color: rgb(8, 248, 0);
+  font-size: 120%;
+  font-weight: bold;
+}
